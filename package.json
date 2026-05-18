@@ -1,0 +1,29 @@
+{
+  "name": "coppice-rc-monitor",
+  "version": "0.1.0",
+  "description": "Floating desktop window for coordinating multiple parallel Claude Code sessions. Bat-signal notifications, file claims, inter-RC messages.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "claude-code",
+    "electron",
+    "ai-agents",
+    "parallel-sessions",
+    "developer-tools"
+  ],
+  "author": "Teo Blind <teo@zhan.capital>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/teoblind/coppice-rc-monitor.git"
+  },
+  "homepage": "https://github.com/teoblind/coppice-rc-monitor#readme",
+  "bugs": {
+    "url": "https://github.com/teoblind/coppice-rc-monitor/issues"
+  },
+  "devDependencies": {
+    "electron": "^32.0.0"
+  }
+}
